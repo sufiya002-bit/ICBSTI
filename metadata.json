@@ -1,0 +1,6 @@
+{
+  "name": "ICBSTI-2026 Conference",
+  "description": "International Conference on Bamboo: Science, Technology and Innovation for Sustainable Development",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

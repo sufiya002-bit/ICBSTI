@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-emerald-50: #F1EFE7;
+  --color-emerald-100: #D8F3DC;
+  --color-emerald-200: #b4e4c3;
+  --color-emerald-300: #95D5B2;
+  --color-emerald-400: #84A98C;
+  --color-emerald-500: #52796F;
+  --color-emerald-600: #2D5A27; 
+  --color-emerald-700: #264a21;
+  --color-emerald-800: #1B4332; 
+  --color-emerald-900: #102a1f; 
+  --color-emerald-950: #0a1f16;
+  
+  --color-neutral-50: #FDFCF8; 
+  --color-neutral-100: #F5F2ED; 
+  --color-neutral-150: #F0EDE5; 
+  --color-neutral-200: #E0D8C8; 
+  --color-neutral-300: #D4CEBF; 
+  --color-neutral-400: #A8A892;
+  --color-neutral-500: #8E8E70; 
+  --color-neutral-600: #5A5A40; 
+  --color-neutral-700: #42422f;
+  --color-neutral-800: #2D332D; 
+  --color-neutral-900: #1f241f; 
+  --color-neutral-950: #101210;
+}
+
+body {
+  background-color: var(--color-neutral-50);
+  background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDQwIDQwIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiM1QTVBNDAiIGZpbGwtb3BhY2l0eT0iMC4wMyI+PHBhdGggZD0iTTAgMjhoMjB2MmgyMFYwaC0yMHYyOEgwem0yMC0yOEgwdjIwaDIwdjEwaDIwVjBoLTIwek0wIDBoMTB2MTBIMHoiLz48L2c+PC9nPjwvc3ZnPg==');
+}
